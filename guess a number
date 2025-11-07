@@ -1,0 +1,24 @@
+import random
+def user_choice():
+    c = int(input("Enter your choice :"))
+    return c
+def num_gen(n):
+    a = random.randint(1,n)
+    return a
+def main():
+    attempts = 0
+    n = int(input("Enter the number for guess pool :"))
+    a = num_gen(n)
+    while attempts < 3:
+        c = user_choice()
+        if c == a:
+            print("wonnnnn")
+            break
+        if c > a:
+            print("too faar")
+        else:
+            print("you were close")
+        attempts += 1
+    print("correct answer :", a)
+
+main()
